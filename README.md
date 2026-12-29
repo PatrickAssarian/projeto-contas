@@ -2,7 +2,29 @@
 
 Aplicativo web progressivo (**PWA**) para controle financeiro de casais, separando **contas divididas (50/50)** de **finanças pessoais privadas** — tudo sincronizado em tempo real com Firebase.
 
-> **Versão atual:** `1.6.1` · **App online:** https://projeto-contas-ebon.vercel.app
+> **Versão atual:** `1.6.1` · **Acesse o app:** https://projeto-contas-ebon.vercel.app
+
+---
+
+## Como Acessar e Instalar no Celular (Passo a Passo)
+
+Qualquer pessoa pode começar a usar o app em menos de 1 minuto seguindo estes passos:
+
+1. **Abra o link pelo navegador do celular:**
+   - Acesse **https://projeto-contas-ebon.vercel.app** (no **Chrome** se estiver no Android, ou no **Safari** se estiver no iPhone).
+2. **Faça login com sua conta Google:**
+   - Toque em **"Entrar com o Google"** e escolha sua conta (também é possível criar conta com e-mail e senha).
+3. **Crie ou entre em um casal:**
+   - **Primeira pessoa:** confira seu nome e toque em **"Criar casal"**. O app gera um **código de convite de 6 caracteres** (que fica sempre visível na engrenagem de Configurações ⚙️).
+   - **Segunda pessoa:** após logar com a própria conta Google, vá na seção **"Segunda pessoa"**, digite o código recebido e toque em **"Entrar no casal"**.
+   - *(Dica: quem quiser usar apenas o controle individual também pode clicar em **"Criar casal"** normalmente.)*
+4. **Instale o aplicativo na tela inicial (modo app):**
+   - Na tela inicial (**Início**), toque no ícone da **engrenagem ⚙️** no canto superior direito para abrir as **Configurações**.
+   - Role até a seção **Aplicativo → Instalar no celular** e toque no botão **"Instalar"**.
+   - O app será instalado na tela inicial do celular para abrir em tela cheia, como um aplicativo normal.
+   - *(No **iPhone/Safari**, caso o botão mostre as instruções em vez do pop-up automático, toque no ícone de **Compartilhar** na barra inferior do Safari e escolha **"Adicionar à Tela de Início"**; no **Android/Chrome**, também é possível instalar pelo menu `⋮` → **"Instalar aplicativo"**.)*
+5. **Configure o cartão e estabelecimentos (para contas divididas):**
+   - Ainda em **Configurações ⚙️**, selecione **Quem é o titular do cartão?** (para o app calcular automaticamente quem deve transferir a metade para quem) e cadastre os estabelecimentos onde vocês costumam comprar.
 
 ---
 
@@ -112,10 +134,3 @@ node tests/calc.test.mjs
    npx vercel --prod
    ```
 2. Adicione o domínio gerado pela Vercel em **Firebase Console > Authentication > Configurações > Domínios autorizados** para habilitar o login com Google em produção.
-
----
-
-## Instalação no Celular
-
-- **Android (Chrome):** menu `⋮` → **Instalar aplicativo** (ou toque em **Instalar** nas Configurações do app).
-- **iPhone (Safari):** botão **Compartilhar** → **Adicionar à Tela de Início**.
